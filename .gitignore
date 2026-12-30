@@ -1,0 +1,8 @@
+# Pacotes binários vão na aba Releases do GitHub
+*.zip
+*.sha256
+*.hashes.txt
+*.pqc
+chave*.json
+.env
+.env.*
